@@ -1,1 +1,2 @@
-Application version from developer 1
+Application version 1.0
+Changes from developer 1 and developer 2 successfully merged.
